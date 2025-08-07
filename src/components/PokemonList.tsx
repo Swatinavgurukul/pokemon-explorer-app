@@ -17,6 +17,7 @@ const PokemonList = () => {
 
   useEffect(() => {
     if (data?.getAllPokemon) {
+        console.log('Fetched Pokémon:', data);
       // Append new data to existing list
       setPokemonList((prev) => [...prev, ...data.getAllPokemon]);
 
